@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* main */
+html, body{
+    height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+/* navigation */
+.navbar{
+    background: rgb(21, 204, 21);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    min-height: 60px;
+    width: 100%;
+}
+.logo{
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    padding-left: 20px;
+}
+.link{
+    display: flex;
+    list-style: none;
+}
+.link li a{
+    text-decoration: none;
+    color: white;
+    padding: 12px;
+    text-transform:uppercase;
+    font-weight: bold;
+    font-size: 20px;
+}
+.link li a:hover{
+    color:black;
+    background:white;
+    border-radius: 15px;
+}
+.menu{
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+  user-select: none;
+  color: white;
+  padding: 15px;
+}
+#toggle{
+    display: none;
+}
+@media(max-width: 790px){
+    .menu{
+        display: block;
+    }
+
+    .link{
+    position: fixed;
+    top: 60px;
+    right: -50%;
+    width: 50%;
+    background:rgb(14, 152, 14);
+    flex-direction: column;
+    align-items: center;
+    transition: right 0.5s ease;
+    }
+
+    .link li {
+    margin: 20px 0;
+    }
+
+    .link li a {
+    color: white;
+    font-size: 22px;
+    }
+
+    #toggle:checked + .menu + .link {
+        right: 0;
+    }
+}
+
+/* Tools */
+
+.name2{
+    text-align: center;
+    margin: 40px 0;
+    font-size: 60px;
+}
+.container2 {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 20px 20px;
+    justify-content: center;
+}
+
+.box2 {
+    width: 300px;
+    height: 300px;
+    background-color:  #0A2940;
+    display: flex;
+    border-radius: 6px;
+    padding: 10px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center; 
+    transition: all 0.3s ease;
+    font-size: 30px;
+    font-weight: bold;
+    box-shadow: #333 0px 5px 15px;
+}
+.box2:hover{
+    transform: scale(1.05);
+    
+}
+
+.box2 i {
+    color: #2ECC71;
+    font-size: 45px;
+}
+
+.box2 h3{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.box2 p{
+    color: white;
+    font-size: 16px;
+    margin: auto 15px;
+    font-weight: lighter;
+    margin-top: 30px;
+    display: none; 
+}
+
+.box2:hover p{
+    display: block;
+    
+}
+
+/* footer */
+.footer{
+    background: rgb(21, 204, 21);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    margin-top: auto;
+}
+.footer p{
+    font-size: 18px;
+}

@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html, body{
+    height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+/* navigation */
+
+.navbar{
+    background: rgb(21, 204, 21);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    min-height: 60px;
+    width: 100%;
+}
+.logo{
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    padding-left: 20px;
+}
+.link{
+    display: flex;
+    list-style: none;
+}
+.link li a{
+    text-decoration: none;
+    color: white;
+    padding: 12px;
+    text-transform:uppercase;
+    font-weight: bold;
+    font-size: 20px;
+}
+.link li a:hover{
+    color:rgb(21, 204, 21);
+    background:white;
+    border-radius: 15px;
+}
+.menu{
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+  user-select: none;
+  color: white;
+  padding: 15px;
+}
+#toggle{
+    display: none;
+}
+@media(max-width: 790px){
+    
+    .menu{
+        display: block;
+    }
+
+    .link{
+    position: fixed;
+    top: 60px;
+    right: -50%;
+    width: 50%;
+    background:rgb(14, 152, 14);
+    flex-direction: column;
+    align-items: center;
+    transition: right 0.5s ease;
+    border-radius: 0 0 0 15px;
+    }
+
+    .link li {
+    margin: 20px 0;
+    }
+
+    .link li a {
+    color: white;
+    font-size: 22px;
+    }
+
+    #toggle:checked + .menu + .link {
+        right: 0;
+    }
+}
+
+/* showcase */
+
+.showcase{
+    text-align: center;
+    padding: 150px 20px;
+    background-image: url("../images/background\ home.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+
+}
+.showcase h1{
+    font-size: 60px;
+    color: #333;
+}
+.showcase h1 span{
+    color: rgb(21, 204, 21);
+}
+.showcase p{
+    font-size: 25px;
+    color: black;
+    margin-top: 60px;
+}
+.showcase .btn{
+    text-decoration: none;
+    background: #333;
+    color: white;
+    border-radius: 50px;
+    padding: 12px 20px;
+    margin: 30px;
+    display: inline-block;
+    font-size: 23px;
+}
+
+/* features */
+
+.name{
+    text-align: center;
+    margin: 40px 0;
+    font-size: 60px;
+}
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 20px;
+    justify-content: center;
+}
+.box {
+    width: 340px;
+    height: 300px;
+    background-color:  #0A2940;
+    display: flex;
+    border-radius: 6px;
+    padding: 10px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+    font-size: 30px;
+    font-weight: bold;
+}
+.box:hover{
+    transform: scale(1.05);
+    
+}
+.box h3{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 15px;
+    display: block;
+}
+.box:hover h3{
+    display: none;
+}
+.box p{
+    color: white;
+    font-size: 16px;
+    margin: auto 15px;
+    font-weight: lighter;
+    margin-top: 30px;
+    display: none;
+}
+
+.box:hover p{
+    display: block;
+}
+
+/* Services */
+
+.name2{
+    text-align: center;
+    margin: 40px 0;
+    font-size: 60px;
+}
+.container2 {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 20px 20px;
+    justify-content: center;
+}
+
+.box2 {
+    width: 300px;
+    height: 300px;
+    background-color:  #0A2940;
+    display: flex;
+    border-radius: 6px;
+    padding: 10px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center; 
+    transition: all 0.3s ease;
+    font-size: 30px;
+    font-weight: bold;
+    box-shadow: #333 0px 5px 15px;
+}
+.box2:hover{
+    transform: scale(1.05);
+    
+}
+
+.box2 i {
+    color: #2ECC71;
+    font-size: 45px;
+}
+
+.box2 h3{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.box2 p{
+    color: white;
+    font-size: 16px;
+    margin: auto 15px;
+    font-weight: lighter;
+    margin-top: 30px;
+    display: none; 
+}
+
+.box2:hover p{
+    display: block;
+    
+}
+
+/* feedback */
+
+.feedback{
+    text-align: center;
+    padding: 50px;
+    background-color: #0A2940;
+}
+.feedback h2{
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+}
+.feedback p{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.feedback input{
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px 0 0 10px;
+}
+.feedback button{
+    background: white;
+    color: #0A2940;
+    border: none;
+    border-radius: 0 10px 10px 0px;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+.feedback button:hover{
+    background: #333;
+    color: white;
+}
+
+/* footer */
+
+.footer{
+    background: rgb(21, 204, 21);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    margin-top: auto;
+}
+.footer p{
+    font-size: 18px;
+}
